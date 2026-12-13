@@ -13,4 +13,3 @@ class Solution:
             return ans*10**5
         else:
             return ans*(-1)*(10**5)
-        
